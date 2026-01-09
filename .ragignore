@@ -1,0 +1,3 @@
+# Patterns to exclude from RAG indexing
+node_modules
+.git

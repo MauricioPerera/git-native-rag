@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git-Native RAG Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="icon">🛰️</span>
+                <h1>RAG.OS</h1>
+            </div>
+            <nav>
+                <button class="nav-item active" data-view="overview">Overview</button>
+                <button class="nav-item" data-view="semantic">Semantic Map</button>
+                <button class="nav-item" data-view="search">Search Lab</button>
+                <button class="nav-item" data-view="config">Configuration</button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-badge">
+                    <span class="pulse"></span>
+                    Local SQLite Connected
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header class="top-bar">
+                <h2 id="view-title">Dashboard Overview</h2>
+                <div class="repo-info" id="repo-name">git-native-rag</div>
+            </header>
+
+            <div id="view-content" class="view-content">
+                <!-- Dynamic Content Here -->
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

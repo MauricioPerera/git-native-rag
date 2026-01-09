@@ -1,0 +1,44 @@
+{
+    "name": "git-native-rag",
+    "version": "1.0.0",
+    "description": "Privacy-first, local RAG CLI for code indexing with MCP integration",
+    "main": "index.js",
+    "bin": {
+        "rag": "./bin/rag.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:ollama": "vitest run test/real-ollama.test.ts",
+        "test:gemma": "vitest run test/gemma-models.test.ts",
+        "test:all": "vitest run --config vitest.config.all.ts",
+        "ui:dev": "cd ui && npm run dev",
+        "ui:build": "cd ui && npm run build"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.25.2",
+        "base64-js": "^1.5.1",
+        "better-sqlite3": "^11.0.0",
+        "commander": "^12.0.0",
+        "express": "^5.2.1",
+        "fs-extra": "^11.2.0",
+        "ignore": "^5.3.1",
+        "ml-pca": "^4.1.1",
+        "open": "^11.0.0",
+        "typescript": "^5.3.3",
+        "umap-js": "^1.4.0",
+        "zod": "^3.22.4"
+    },
+    "devDependencies": {
+        "@types/better-sqlite3": "^7.6.11",
+        "@types/express": "^5.0.6",
+        "@types/fs-extra": "^11.0.4",
+        "@types/node": "^20.11.24",
+        "tsx": "^4.7.1",
+        "vitest": "^1.6.0"
+    },
+    "engines": {
+        "node": ">=20.0.0"
+    }
+}

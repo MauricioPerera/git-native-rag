@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "tool": "git-native-rag",
+  "config": {
+    "embeddingModel": "embeddinggemma",
+    "summaryModel": "gemma3:270m",
+    "provider": "ollama",
+    "maxContextTokens": 512,
+    "embeddingDimension": 768
+  },
+  "entries": [
+    {
+      "file": "src/auth.ts",
+      "hash": "hash1",
+      "chunks": []
+    },
+    {
+      "file": "src/api.ts",
+      "hash": "hash2",
+      "chunks": []
+    }
+  ],
+  "directories": [
+    {
+      "path": "src",
+      "level": 0
+    }
+  ]
+}
